@@ -1,0 +1,1 @@
+We followed roughly the FAIRification workflow as described [here](https://doi.org/10.1162/dint_a_00028). Not included in this workflow but nonetheless rather important are two project management steps 1) to have an agreed upon project plan and timeline; and 2) to assemble a multidisciplinary team that dedicates a specified amount of time to FAIRification during the project.
