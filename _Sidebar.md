@@ -1,0 +1,10 @@
+* [Home](https://github.com/LUMC-DCC/LLS-FAIRification/wiki)
+* [FAIRification workflow notes](https://github.com/LUMC-DCC/LLS-FAIRification/wiki/FAIRification-workflow)
+  * [Step 0. Project plan and team](https://github.com/LUMC-DCC/LLS-FAIRification/wiki/Step-0.-Project-plan-and-team) 
+  * [Step 1. Identify FAIRification objective](https://github.com/LUMC-DCC/LLS-FAIRification/wiki/Step-1.-Identify-FAIRification-objective)
+  * [Step 2 and 3. Analyze (meta)data](https://github.com/LUMC-DCC/LLS-FAIRification/wiki/Step-2-and-3.-Analyze-(meta)data)
+  * [Step 4a. Define semantic data model](https://github.com/LUMC-DCC/LLS-FAIRification/wiki/Step-4a.-Define-semantic-model)
+  * [Step 5a and 6. Make data linkable and host ontologize data](https://github.com/LUMC-DCC/LLS-FAIRification/wiki/Step-5a-and-6.-Make-data-linkable-and-host-ontologized-data)
+  * [Step 7. Assess FAIR data](https://github.com/LUMC-DCC/LLS-FAIRification/wiki/Step-7.-Assess-FAIR-data)
+* [Tools used to ontologize data](https://github.com/LUMC-DCC/LLS-FAIRification/wiki/Tools-used-to-ontologize-data)
+
