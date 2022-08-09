@@ -2,7 +2,7 @@ Here we visualize and describe the Extract-Transform-Load (ETL) process of the L
 
 Add figure 1.
 
-From Figure 1, we can see that the data has been extracted and processed to apply ontologies to it so that RDF data can be generated from it. Data is stored in OPAL and retrieved from it through a script and connected to Ontop-Protege to build “ontologized” data. By “ontologised” data, we mean that the data is built according to the Subject-Predicate-Object logic and ontologies are applied to them. Then this data is exported and subsequently manually imported into GraphDB to be able to query the data via SPARQL.
+From Figure 1, we can see that the data has been extracted and processed to apply ontologies to it so that RDF data can be generated from it. Data is stored in OPAL and retrieved from it through a script and connected to Ontop-Protege to build “ontologized” data. By “ontologized” data, we mean that the data is built according to the Subject-Predicate-Object logic and ontologies are applied to them. Then this data is exported and subsequently manually imported into GraphDB to be able to query the data via SPARQL.
 
 ## OPAL
 [OPAL](https://dw.clinicalresearch.nl/pub/study/lls) is a data warehouse designed to integrate and store data under a standardized model in a central data repository. It gathers data from various resources and provides them in one place. Through web services, data within OPAL may be accessed and offers the following features: import/export, data vocabularies, projects, tables, resources, rights, users, etc. 
