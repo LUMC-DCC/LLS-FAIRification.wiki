@@ -1,4 +1,4 @@
-## What did we do
+## What we did
 1. The FAIRification steward wrote a project plan and a team was formed of a) FAIRification steward(s), leading the FAIRification process, acting as liaison between domain and FAIR experts, and being first contact point for the domain data steward; b) a domain data steward with knowledge about the LLS-data and a developer/engineering background, basically 'doing' the transformation from tabular to ontologized data; c) a domain expert with knowledge about LLS history, context and data, providing input and feedback on what the data mean and if the constructed model represent this correctly; d) FAIR ontology experts, providing advice on ontology engineering.
 2. Over the course of 6 months we decided to plan several modeling meetings. In between FAIRification and domain data stewards were in direct contact via MS Teams. A dedicated MS Teams channel was set up to make quick discussions between members of the team possible.
 
