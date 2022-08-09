@@ -1,1 +1,6 @@
-text
+## What did we do
+1. The FAIRification steward wrote a project plan and a team was formed of a) FAIRification steward(s), leading the FAIRification process, acting as liaison between domain and FAIR experts, and being first contact point for the domain data steward; b) a domain data steward with knowledge about the LLS-data and a developer/engineering background, basically 'doing' the transformation from tabular to ontologized data; c) a domain expert with knowledge about LLS history, context and data, providing input and feedback on what the data mean and if the constructed model represent this correctly; d) FAIR ontology experts, providing advice on ontology engineering.
+2. Over the course of 6 months we decided to plan several modeling meetings. In between FAIRification and domain data stewards were in direct contact via MS Teams. A dedicated MS Teams channel was set up to make quick discussions between members of the team possible.
+
+## Considerations
+1. The generic FAIRification workflow paper doesn't mention a project plan. It does mention that the described workflow requires a multidisciplinary team of different experts. Because FAIRification can be a time-consuming effort and often people from different departments and backgrounds have to work together it is wise to make explicit what is the goal, milestones and timeline (planning) of the project, which people are involved for how much time and what is their role, the way of working, etc. So just some basic project management to be on the same page.
