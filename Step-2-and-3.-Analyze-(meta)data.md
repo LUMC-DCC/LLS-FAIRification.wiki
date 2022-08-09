@@ -1,1 +1,5 @@
-text
+## What we did
+Since our FAIRification objective focused on the data - not on the metadata - we skipped step 3 (and subsequent step 4b and 5b). Analyzing the (FAIR) status of the data is an important step for the FAIRification steward to get familiar with the data. We did not formally assess the FAIR status of the data by some FAIR evaluation tool, but tried to get familiar with the data by 1) asking for and looking at codebooks; 2) asking questions to the domain expert and domain data steward; 3) looking at the [Mica catalogue](https://dw.clinicalresearch.nl/pub/study/lls) for descriptions of and value options for LLS-variables; 4) reading related scientific papers and searching the internet.
+
+## Considerations
+1. Depending on the FAIR status of the (meta)data, it would help FAIRification steward(s) to get data access to get familiar with the data. In our case the FAIRification steward(s) did not get access because LLS-data are privacy-sensitive and the stewards were not part of the research team. Perhaps access was possible when putting some more effort in it, signing a confidentiality agreement, etc. but basically this would mean analyzing and spending time on FAIR subprinciple A1.
