@@ -1,1 +1,7 @@
-text
+## What we did
+1. In a couple of meetings with the domain experts/data stewards, the FAIRification steward and a FAIR expert we tried to formulate the FAIRification objective. We discussed about the focus on the F, A, I or R of FAIR, and on the focus on metadata or data. This resulted in an arguably still rather general objective to make a small subset of the LLS-data that are relevant for other cohort studies as well semantically interoperable for potential future federated analyses over different cohorts.
+
+## Considerations
+1. Identifying the FAIRification objective is a critical step that drives (the success of) the process. It requires time and discussion in a team with both domain and data modelling expertise, and skills to penetrate and understand the 'clients' needs.
+2. It is recommended to specify one or more 'driving user questions', i.e. concrete questions or queries the domain expert has that should be more easily answered with FAIRified data as compared to unFAIRified data. 
+3. It would be good to have more guidance how to arrive to good FAIRification objectives or driving user questions. Some ideas exist that borrow from [goal-modeling and ontology 'competency questions'](https://sol.sbc.org.br/journals/index.php/jidm/article/view/1425). Another manner could be to define 'user stories' in the form of 'As a {researcher/clinician/..} I want to {predict the disease discourse of a patient/..} so that I {can identify new treatments/..}. The first couple of meetings could also be helped by a set of guiding discussion questions. 
