@@ -2,7 +2,7 @@
 In this wiki you can find more information about the FAIRification process, our experiences, and tools we used (see the sidebar on the right). More information about LLS, the semantic model and related code itself can be found in the [Github repository](https://github.com/LUMC-DCC/LLS-FAIRification).
 
 ## General considerations: FAIRification as a service?
-A sub goal of this pilot project was to explore what is necessary to be able to offer a FAIRification as a service to LUMC researchers / research teams. On the wiki-pages you will find FAIRification-step-specific considerations. On this home page we summarize more general considerations.
+A subgoal of this pilot project was to explore what is necessary to be able to offer a FAIRification as a service to LUMC researchers / research teams. On the wiki-pages you will find FAIRification-step-specific considerations. On this home page we summarize more general considerations.
 
 To clarify, by FAIRification as a service we mean that:
 * A researcher or research team (i.e., the client) would like to go, for some reason, from a not so FAIR (meta)data situation to a more FAIR (meta)data situation;
