@@ -4,3 +4,4 @@
 
 ## Considerations
 1. The generic FAIRification workflow paper doesn't mention a project plan. It does mention that the described workflow requires a multidisciplinary team of different experts. Because FAIRification can be a time-consuming effort and often people from different departments and backgrounds have to work together it is wise to make explicit what is the goal, milestones and timeline (planning) of the project, which people are involved for how much time and what is their role, the way of working, etc. So just some basic project management to be on the same page.
+2. For FAIRification as a service, a plan should be included for the technical management, maintenance and support procedures of the model and hosting of FAIR (meta)data.
