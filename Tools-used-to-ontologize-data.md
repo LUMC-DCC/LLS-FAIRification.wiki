@@ -5,15 +5,14 @@ Add figure 1.
 From Figure 1, we can see that the data has been extracted and processed to apply ontologies to it so that RDF data can be generated from it. Data is stored in OPAL and retrieved from it through a script and connected to Ontop-Protege to build “ontologized” data. By “ontologized” data, we mean that the data is built according to the Subject-Predicate-Object logic and ontologies are applied to them. Then this data is exported and subsequently manually imported into GraphDB to be able to query the data via SPARQL.
 
 ## OPAL
-[OPAL](https://dw.clinicalresearch.nl/pub/study/lls) is a data warehouse designed to integrate and store data under a standardized model in a central data repository. It gathers data from various resources and provides them in one place. Through web services, data within OPAL may be accessed and offers the following features: import/export, data vocabularies, projects, tables, resources, rights, users, etc. 
-
-Add OPAL-script
-
+[OPAL](https://www.obiba.org/pages/products/opal/) is a data warehouse application from the [OBiBa](https://www.obiba.org/pages/products/opal/) software suite. Within Opal all necessary tools can be found to import, validate, request, report, analyse and export data via integration with R. Other functionalities of Opal are:
+* linking [resources](https://opaldoc.obiba.org/en/latest/resources.html) in Opal
+* integration with [DataSHIELD](https://www.obiba.org/pages/products/datashield/) (this makes pooled statistical analyses at an individual level possible without actually combining data from several sources)
+* integration with PowerBI (extended dashboard tool) 
+In order to make a direct connection between OPAL and Ontop, the backend database of OPAL was transformed from MongoDB into MySQL. See [here](https://dw.clinicalresearch.nl/pub/study/lls) the data catalogue (Mica) for the Leiden Longevity Study OPAL data.
 
 ## Ontop   
-[Ontop](https://ontop-vkg.org/tutorial/basic/setup.html#ontop-protege-setup) is a platform for querying Relational Database Management System (RDBMs) through OWL/RDFs ontologies. It builds logic of triples with application ontologies and can be used as a stand-alone application or as a plug-in for Protégé as a reasoner/query engine capable of responding to SPARQL queries. For the LLS project, we used Ontop-Protégé for designing and testing “ontologized” data.
-
-Add RDF-example
+[Ontop](https://ontop-vkg.org/) is a platform that builds logic of triples with application ontologies and can be used as a stand-alone application or as a plug-in for [Protégé](https://protege.stanford.edu/) as a reasoner/query engine capable of responding to SPARQL queries. It can connect to a Relational Database Management System (RDBMs), in this case OPAL, through OWL/RDFs ontologies. For the LLS project, we used Ontop-Protégé for designing and testing 'ontologized' data. The current version of the triples is stored at a local Datasafe folder.
  
 ## GraphDB
-[GraphDB](https://graphdb.ontotext.com/documentation/10.0/index.html) is a graph database and knowledge discovery tool that answers SPARQL queries. Data in GraphDB is stored in RDF so that researchers or data users can send queries to gain knowledge. 
+[GraphDB](https://www.ontotext.com/products/graphdb/) is an RDF database (or triplestore, or semantic graph database) for knowledge graphs. It allows you to link diverse data, index it for semantic search and enrich it via text analysis to build big knowledge graphs.
