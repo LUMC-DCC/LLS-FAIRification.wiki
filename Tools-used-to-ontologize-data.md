@@ -1,6 +1,5 @@
 Here we visualize and describe the Extract-Transform-Load (ETL) process of the LLS FAIRification workflow and provide more details and tools that were used for it. In the LLS project, we transformed tabular data into "ontologized" data represented in RDF by applying a self-developed application ontology. The below given schema shows the process of generating an RDF graph from tabular data.
-
-Add figure 1.
+![alt text](https://github.com/LUMC-DCC/LLS-FAIRification/blob/main/figures/opal-ontop-graphdb.JPG "Figure 1")
 
 From Figure 1, we can see that the data has been extracted and processed to apply ontologies to it so that RDF data can be generated from it. Data is stored in OPAL and retrieved from it through a script and connected to Ontop-Protege to build “ontologized” data. By “ontologized” data, we mean that the data is built according to the Subject-Predicate-Object logic and ontologies are applied to them. Then this data is exported and subsequently manually imported into GraphDB to be able to query the data via SPARQL.
 
